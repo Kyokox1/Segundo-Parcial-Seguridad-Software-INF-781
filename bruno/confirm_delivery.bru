@@ -1,0 +1,19 @@
+meta {
+  name: POST confirmar entrega
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8000/api/deliveries/1/confirm
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{repartidor_token}}
+}
+
+body:json {
+  {}
+}

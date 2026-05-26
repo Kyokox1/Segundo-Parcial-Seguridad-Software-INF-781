@@ -1,0 +1,14 @@
+meta {
+  name: GET /api/products (repartidor)
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:8000/api/products
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{repartidor_token}}
+}

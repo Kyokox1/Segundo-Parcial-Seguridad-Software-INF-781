@@ -1,0 +1,18 @@
+meta {
+  name: Obtener token repartidor
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8000/api/sanctum/token
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "email": "repartidor@almatrack.com",
+    "password": "password"
+  }
+}

@@ -1,0 +1,18 @@
+info:
+  name: POST confirmar entrega
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8000/api/deliveries/1/confirm
+  body:
+    type: json
+    data: "{}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

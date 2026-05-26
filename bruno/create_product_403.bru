@@ -1,0 +1,21 @@
+meta {
+  name: POST crear producto (debe dar 403)
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8000/api/products
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{repartidor_token}}
+}
+
+body:json {
+  {
+    "nombre": "Intento no autorizado"
+  }
+}
