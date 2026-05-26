@@ -2,6 +2,7 @@
 
 **INF781 — Seguridad de Software | Examen 2do Parcial**  
 Nombre: Kevin Bejarano Ruiz
+
 Stack: Laravel 13 · PHP 8.3 · PostgreSQL · spatie/laravel-permission ^7.0
 
 ---
