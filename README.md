@@ -9,7 +9,9 @@ Stack: Laravel 13 · PHP 8.3 · PostgreSQL · spatie/laravel-permission ^7.0
 
 Sistema para controlar el inventario de un almacén, en el que cada rol solo puede hacer lo que le corresponde. El foco del proyecto es la autorización; el catálogo de productos usa datos de ejemplo.
 
-<!-- demo -->
+**Demo:** https://almatrack-kyokox1.vercel.app
+
+Los usuarios de prueba aparecen en la pantalla de inicio de sesión. Los datos son de ejemplo y cualquiera puede modificarlos: no uses información real.
 
 ## Características
 
