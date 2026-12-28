@@ -17,6 +17,7 @@ class DatabaseSeeder extends Seeder
             'name'     => 'Admin AlmaTrack',
             'email'    => 'admin@almatrack.com',
             'password' => bcrypt('password'),
+            'warehouse_id' => 1,
         ]);
         $admin->assignRole('admin'); // guard web por defecto
 

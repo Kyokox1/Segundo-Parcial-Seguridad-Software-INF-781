@@ -7,6 +7,28 @@ Stack: Laravel 13 · PHP 8.3 · PostgreSQL · spatie/laravel-permission ^7.0
 
 ---
 
+Sistema para controlar el inventario de un almacén, en el que cada rol solo puede hacer lo que le corresponde. El foco del proyecto es la autorización; el catálogo de productos usa datos de ejemplo.
+
+<!-- demo -->
+
+## Características
+
+- Registro de entradas y salidas del almacén, con aprobación del supervisor o del administrador.
+- Creación y edición de roles y permisos desde la interfaz. El rol `admin` está protegido.
+- Permisos separados para la web (sesión) y la API (token de Sanctum).
+- Reglas por almacén: un almacenista solo registra movimientos del suyo.
+
+## Cómo usarlo
+
+1. Entra como almacenista y registra un movimiento.
+2. Entra como supervisor y apruébalo.
+3. Entra como administrador y cambia los permisos de un rol.
+4. Obtén un token como repartidor y prueba la API con Bruno.
+
+Los usuarios están en [Usuarios de prueba](#usuarios-de-prueba).
+
+---
+
 ## Requisitos previos
 
 - PHP 8.3+

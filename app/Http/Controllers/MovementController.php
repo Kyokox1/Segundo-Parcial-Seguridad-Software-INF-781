@@ -14,6 +14,7 @@ class MovementController extends Controller implements HasMiddleware
         return [
             new Middleware('permission:registrar movimiento', only: ['create', 'store']),
             new Middleware('permission:aprobar movimiento',   only: ['update']),
+            new Middleware('role:admin',                      only: ['destroy']),
         ];
     }
 

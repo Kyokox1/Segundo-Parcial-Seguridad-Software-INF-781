@@ -12,6 +12,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
+        // Detrás del proxy de Vercel: respeta HTTPS y la IP real
+        $middleware->trustProxies(at: '*');
+
         // Alias de middleware de spatie/laravel-permission
         $middleware->alias([
             'role'                => \Spatie\Permission\Middleware\RoleMiddleware::class,
